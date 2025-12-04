@@ -1,0 +1,20 @@
+1.Most operators like -, /, ==, !=, and = are members since they work on the object itself, 
+while << and >> are non-member friends because the stream is the left-hand operand.
+
+2.Operators and methods that don’t modify the point, like distance, 
+midpoint, or Output, are const; in general, any method that shouldn’t change ]
+the object should be marked const.
+
+3.Equality/inequality return bool, input/output return streams for chaining, 
+and assignment returns a reference to allow chained assignments.
+
+4.It’s fine for this lab because it’s convenient and demonstrates operator 
+overloading, even if it’s a bit unusual mathematically.
+
+5.There’s no natural ordering for 2D points, so it would be arbitrary and confusing.
+
+6.Those operators have established meanings in C++, so using them for flip or 
+shift would be misleading.
+
+7.I kept the original methods because they’re still useful and more explicit; 
+operators just add convenient alternatives.
