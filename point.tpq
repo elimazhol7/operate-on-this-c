@@ -17,4 +17,4 @@ overloading, even if it’s a bit unusual mathematically.
 shift would be misleading.
 
 7.I kept the original methods because they’re still useful and more explicit; 
-operators just add convenient alternatives.
+ operators just add convenient alternatives.

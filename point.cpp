@@ -31,8 +31,15 @@ double Point::operator-(const Point& other) const { return distance(other); }
 Point Point::operator/(const Point& other) const {
     return Point((x + other.x) / 2.0, (y + other.y) / 2.0);
 }
-bool Point::operator==(const Point& other) const { return x == other.x && y == other.y; }
-bool Point::operator!=(const Point& other) const { return !(*this == other); }
+bool Point::operator==(const Point& other) const {
+    const double EPS = 1e-9;
+    return std::abs(x - other.x) < EPS && std::abs(y - other.y) < EPS;
+}
+
+bool Point::operator!=(const Point& other) const {
+    return !(*this == other);
+}
+
 Point& Point::operator=(const Point& other) {
     if (this != &other) {
         x = other.x;
